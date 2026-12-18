@@ -1,0 +1,280 @@
+# Beat Lab changelog
+
+## Shipped
+- 2026-10-09 08:18 CDT: v1 (lean after 2 builds hit size limit): Channel Rack (kick/clap/hats), 2-octave keyboard, lessons 1-4 (beats & steps, house groove, 12 notes, higher/lower ear game).
+- 2026-10-09 08:45 CDT: Piano Roll (C3-C5, 16 steps synced to transport, Lead/Bass synth, None/C major/A minor scale tint, Clear).
+- 2026-10-09 09:12 CDT: Lesson 'Half steps & whole steps' with play buttons, Demo and Check.
+- 2026-10-09 09:42 CDT: Lesson 'The major scale' (W W H W W W H, Play scale button with key lighting, Check).
+- 2026-10-09 10:12 CDT: Lesson 'A minor scale in the Piano Roll' (set scale button, play scale, Am chord check).
+- 2026-10-09 10:42 CDT: Genre presets (House 124, Techno 130, Lo-fi 82 w/ swing) dropdown in transport.
+- 2026-10-09 11:12 CDT: Pentatonic scale option + Snap-to-scale checkbox in Piano Roll.
+- 2026-10-09 11:40 CDT: Ear game lesson 'Major or minor?' (random C/A triad, score, 5 right completes).
+- 2026-10-09 12:12 CDT: Chord Builder panel (root + type, notes, interval formula, keyboard highlight, Play).
+- 2026-10-09 12:42 CDT: Lesson 'Triads: major vs minor' (Play C major/minor, Check).
+- 2026-10-09 13:12 CDT: Chords in a key strip (A minor / C major, Roman numerals, clickable).
+- 2026-10-09 13:42 CDT: Classic progressions player (House, Lo-fi, Techno) with looping Load/Stop and chord highlight.
+- 2026-10-09 14:12 CDT: Seventh chords (maj7, m7, dom7) in Chord Builder.
+- 2026-10-09 14:41 CDT: Lesson 'Bassline: roots on the offbeats' (Set Bass, Demo, auto-check).
+- 2026-10-09 15:12 CDT: Lesson 'Writing a melody' (Set Lead + A minor, Demo, rule-based Check).
+- 2026-10-09 15:41 CDT: Ear game 'Melody echo' (3-note phrase, repeat on keyboard, 5 right completes).
+- 2026-10-09 16:12 CDT: Lesson 'Intervals by song' (6 song references with Play, random interval quiz, 5 right completes).
+- 2026-10-09 16:41 CDT: Mixer panel (per-group volume, master low-pass, reverb).
+- 2026-10-09 17:12 CDT: Theory cheat sheet modal (button in transport).
+- 2026-10-09 17:42 CDT: Song structure playlist (8 bar slots: Intro/Build/Drop/Break, Play Song).
+- 2026-10-09 18:12 CDT: Lesson 'Mixing basics' (Play demo, Check) + Kick and Hats sliders in Mixer.
+- 2026-10-09 18:41 CDT: Lesson 'Capstone: 8-bar loop' with 5-item auto-ticking checklist.
+- 2026-10-09 19:12 CDT: Export/Import project JSON modals in transport.
+- 2026-10-09 19:42 CDT: Lesson 'Ending on the root (resolution)' (Play unresolved/resolved, Check last Lead note is A).
+- 2026-10-09 20:42 CDT: Melody Hint button in Piano Roll (highlights chord-tone rows, plays suggested note).
+- 2026-10-09 21:10 CDT: Lesson 'Pentatonic melody: no wrong notes' (Set up, Play scale, Demo, Check).
+- 2026-10-09 21:42 CDT: Lesson 'Relative major & minor' (Play C major/A minor, pick-the-key Check).
+- 2026-10-09 22:12 CDT: Ear game lesson 'maj7 vs m7' (random 7th chord, score, 5 right completes).
+- 2026-10-09 22:41 CDT: Chord Builder inversion dropdown (root/1st/2nd).
+- 2026-10-09 23:12 CDT: Tap tempo button in transport.
+- 2026-10-09 23:42 CDT: Melody echo shows scale-degree hint after a miss.
+- 2026-10-10 00:12 CDT: Degrees checkbox: scale-degree numbers on Piano Roll rows.
+- 2026-10-10 00:40 CDT: Metronome checkbox in transport (quarter-note click).
+- 2026-10-10 01:10 CDT: Count-in checkbox (one bar of clicks before play).
+- 2026-10-10 01:42 CDT: Mute/Solo buttons per group in Mixer.
+- 2026-10-10 02:12 CDT: Arp button in Chord Builder (plays chord up and down).
+- 2026-10-10 02:42 CDT: Arp pattern dropdown (up/down, up, down, random).
+- 2026-10-10 03:12 CDT: Arp speed dropdown (8th/16th) in Chord Builder.
+- 2026-10-10 03:42 CDT: Arp octave range dropdown (1 or 2 octaves) in Chord Builder.
+- 2026-10-10 04:12 CDT: Arp gate slider (staccato to legato) in Chord Builder.
+- 2026-10-10 04:42 CDT: Arp swing checkbox in Chord Builder.
+- 2026-10-10 05:12 CDT: Arp Humanize checkbox (random velocity and timing) in Chord Builder.
+- 2026-10-10 05:40 CDT: Piano Roll Humanize button (random per-note velocity).
+- 2026-10-10 06:12 CDT: Lesson 'Humanize the melody' (Set up, Play, Demo, Check after Humanize).
+- 2026-10-10 06:40 CDT: Piano Roll Undo button (30 steps).
+- 2026-10-10 07:12 CDT: Piano Roll Redo button (30 steps).
+- 2026-10-10 07:42 CDT: Ctrl+Z / Ctrl+Y shortcuts for Piano Roll undo/redo.
+- 2026-10-10 08:12 CDT: Piano Roll Transpose -/+ buttons (semitone shift, range-clamped, undoable).
+- 2026-10-10 08:40 CDT: Lesson 'Transpose a melody to a new key' (Play, Transpose +2 then play, Check).
+- 2026-10-10 09:12 CDT: Piano Roll Oct -/+ buttons (12-semitone shift, undoable).
+- 2026-10-10 09:42 CDT: Lesson 'Octave shift: bass vs lead' (Play low/high, Demo, Check after Oct buttons).
+- 2026-10-10 10:12 CDT: Note names checkbox in Piano Roll (bold white row labels).
+- 2026-10-10 10:41 CDT: Circle of fifths wheel modal (button in transport, clickable triads, neighbors highlighted).
+- 2026-10-10 11:12 CDT: Circle of fifths shows key signature (sharps/flats) for selected key.
+- 2026-10-10 11:40 CDT: Lesson 'Neighbor keys on the circle of fifths' (Play C/G major, Open circle, Check).
+- 2026-10-10 12:12 CDT: Lesson 'Modulate up a fifth' (Play melody, Transpose +7, Check).
+- 2026-10-10 12:42 CDT: Piano Roll 'Copy bar 1→2' button (undoable).
+- 2026-10-10 13:12 CDT: Piano Roll 'Clear bar 2' button (undoable).
+- 2026-10-10 13:40 CDT: Piano Roll 'Clear bar 1' button (undoable).
+- 2026-10-10 14:12 CDT: Piano Roll 'Copy bar 2→1' button (undoable).
+- 2026-10-10 14:41 CDT: Lesson 'Mirror a phrase' (Set up, Play, Copy bar 2→1, Check).
+- 2026-10-10 15:11 CDT: Lesson 'Call and response' (Set up, Play, Copy bar 1→2, change a note, Check).
+- 2026-10-10 15:41 CDT: Piano Roll 'Swap bars 1↔2' button (undoable).
+- 2026-10-10 16:11 CDT: Piano Roll 'Reverse bar 1' button (undoable).
+- 2026-10-10 16:41 CDT: Piano Roll 'Reverse bar 2' button (undoable).
+- 2026-10-10 17:12 CDT: Lesson 'Reverse a phrase (retrograde)' (Set up, Play, Reverse bar 1, Check).
+- 2026-10-10 17:41 CDT: Piano Roll 'Reverse both bars' button (undoable).
+- 2026-10-10 18:12 CDT: Piano Roll 'Invert' button (flips melody pitches upside down, undoable).
+- 2026-10-10 18:41 CDT: Lesson 'Invert a melody (mirror pitches)' (Set up, Play, Invert, Check).
+- 2026-10-10 19:12 CDT: Fixed Reverse lesson Set up notes to fit the Piano Roll range (C3-C5).
+- 2026-10-10 19:42 CDT: Piano Roll 'Invert bar 1' button (undoable).
+- 2026-10-10 20:12 CDT: Piano Roll 'Invert bar 2' button (undoable).
+- 2026-10-10 20:41 CDT: Piano Roll 'Retro-invert' button (reverse + invert whole melody, undoable).
+- 2026-10-10 21:12 CDT: Piano Roll 'Shuffle in scale' button (random in-scale pitches, rhythm kept, undoable).
+- 2026-10-10 21:42 CDT: Piano Roll 'Shuffle bar 1' button (undoable).
+- 2026-10-10 22:11 CDT: Piano Roll 'Shuffle bar 2' button (undoable).
+- 2026-10-10 22:41 CDT: Piano Roll 'Shuffle chord tones' button (random root/3rd/5th, rhythm kept, undoable).
+- 2026-10-10 23:12 CDT: Lesson 'Shuffle chord tones (every note fits the chord)' (Set up, Play, Check after Shuffle chord tones).
+- 2026-10-10 23:41 CDT: Piano Roll 'Chords bar 1' button (chord-tone shuffle on bar 1 only, undoable).
+- 2026-10-11 00:12 CDT: Piano Roll 'Chords bar 2' button (chord-tone shuffle on bar 2 only, undoable).
+- 2026-10-11 00:41 CDT: Lesson 'Chord tones in one phrase only' (Set up, Play, Chords bar 1, Check).
+- 2026-10-11 01:12 CDT: Mixer preset buttons (Clean / Lo-fi / Club).
+- 2026-10-11 01:42 CDT: Lesson 'Mixer presets: Clean vs Lo-fi' (Play beat, Clean/Lo-fi buttons, Demo, Check).
+- 2026-10-11 02:12 CDT: Mixer shows active preset name (Clean/Lo-fi/Club/Custom).
+- 2026-10-11 02:45 CDT: Mixer Reset button (back to Clean values, clears mute/solo).
+- 2026-10-11 03:15 CDT: Lesson 'Sharps vs flats (same key, two names)' (Play C#/Db, Yes/No Check).
+- 2026-10-11 03:45 CDT: Ear game lesson 'Same pitch or different?' (enharmonic pair vs semitone, Same/Different, 5 right completes).
+- 2026-10-11 04:12 CDT: Lesson 'Tension and release: the V chord' (Play V, V then i, i then V, Check).
+- 2026-10-11 04:45 CDT: Lesson 'V7: even more tension (E7)' (Play E, E7, E7 then Am, Check).
+- 2026-10-11 05:12 CDT: Lesson 'The iv chord (Dm): a gentle departure' (Play Am, Dm, Am-Dm-Am, Check).
+- 2026-10-11 05:42 CDT: Lesson 'The full cadence: i-iv-V-i' (Play Am-Dm-E-Am, Check).
+- 2026-10-11 06:12 CDT: Lesson 'The VI chord (F): a bright lift' (Play Am, F, Am then F, Check).
+- 2026-10-11 06:45 CDT: Lesson 'The i-VI-III-VII loop' (Play loop, Play with progression player, Check).
+- 2026-10-11 07:15 CDT: Progression player preset 'Lo-fi loop (Am F C G)'.
+- 2026-10-11 07:42 CDT: Lesson 'Bass on the loop roots (i-VI-III-VII)' (Play loop, Play with roots, Check).
+
+## Ideas backlog
+PLANNED (ship roughly in order, one per run; builds hit a size limit, so keep every edit SMALL):
+- (planned list empty; pick best other idea)
+OTHER IDEAS:
+- Circle of fifths interactive wheel
+- Melody "hint" mode that suggests next chord tone
+- Sidechain-style pumping on chords/bass for house
+- Drum fill / variation generator lesson
+- Interval ear trainer with song references
+- Undo/redo in piano roll
+- Piano roll: drag to lengthen notes (multi-step note length)
+- 'Play scale' button that auditions the selected scale up/down with keys lighting
+- Key-label overlay toggle on keyboard
+- Lesson: scale degrees (1-7 numbers) on keyboard
+- Metronome/count-in toggle
+- Piano roll: velocity per note
+- Lesson: swing and groove (try Lo-fi preset)
+- Lesson: pentatonic melody (can't hit a wrong note)
+- Scale-degree labels on piano roll rows
+- Ear game: major/minor chord quality with 7ths (maj7 vs m7)
+- Chord tone highlight on keyboard when chord plays
+- Chord Builder: lower per-note volume for 4-note chords
+- Lesson: triad inversions
+- Ear game: triad quality with root changing
+- Progression loop player: play i-VI-III-VII on repeat
+- Roman numeral quiz: name the chord degree
+- Progression player: tempo-synced drum backing toggle
+- Progression player: add more presets (e.g. i-iv-v)
+- Progression presets using 7th chords (lo-fi ii7-V7-Imaj7)
+- Bassline check: require root notes (C/A) not just any note
+- Lesson: octave-jump bass (house bounce)
+- Melody lesson: call-and-response (answer phrase) exercise
+- Melody echo: longer phrases / difficulty levels
+- Interval quiz: descending intervals and random root note
+- Lesson: chord inversions on the keyboard
+- Mixer: per-channel mute/solo buttons
+- Mixer preset buttons (Clean / Lo-fi / Club)
+- Cheat sheet: add circle-of-fifths and chord-degree table
+- Lesson: reading the cheat sheet to build a song key
+- Song playlist: per-slot custom patterns
+- Lesson: arranging a track with the playlist
+- Lesson: EQ basics (low-cut on hats/chords)
+- Mixer: kick/bass level meters
+- Capstone: make item 5 require a custom arrangement
+- Per-note synth playback (bass vs lead tracks)
+- Lesson: saving and sharing your project
+- Note-name labels toggle on piano roll rows
+- Move new lessons to end of array to protect imported progress
+- Lesson: tension and release with the V chord
+- Name that key: add timer / speed score
+- Name that key: black-key-only difficulty
+- Hint button: follow 'Chords in' key when roll scale is None
+- Lesson: use the Hint button to finish a melody
+- Lesson: blues scale (add the blue note to pentatonic)
+- Piano roll: copy/paste a bar
+- Circle of fifths lesson using relative pairs
+- Lesson: E minor / G major relative pair
+- Ear game: dom7 vs maj7
+- Interval ear game with harmonic (stacked) intervals
+- Progression player: use selected inversion (voice leading)
+- Lesson: smooth voice leading with inversions
+- Lesson: what is BPM (tap along to a song)
+- Mixer: kick/bass sidechain pump toggle
+- Melody echo: random key (not just C)
+- Lesson: scale degrees 1-7 on the keyboard
+- Lesson: reading scale degrees in the Piano Roll (Degrees checkbox)
+- Piano roll: chord-tone coloring per row
+- Piano roll: note length by dragging
+- Lesson: feel the pulse with metronome and count-in
+- Piano roll: velocity per note via click height
+- Lesson: mute/solo to hear each part
+- Arpeggiator tool for Chord Builder chords
+- Lesson: arpeggios in lo-fi
+- Lesson: chord tones vs arpeggio melody
+- Lesson: building a lo-fi chord loop with arp
+- Lesson: arp + chord loop recipe for lo-fi
+- Lesson: staccato vs legato (use the Arp gate)
+- Arp: humanize (random velocity) toggle
+- Lesson: swing in lo-fi (arp swing + Lo-fi preset)
+- Lesson: humanize makes it feel played (Arp humanize + swing)
+- Piano roll: humanize button for Lead notes
+- Piano roll: velocity shown as note brightness
+- Lesson: humanize the melody (Piano Roll Humanize button)
+- Lesson: velocity and accents in house hats
+- Piano roll: undo button
+- Lesson: undo and experiment fearlessly
+- Piano roll: keyboard shortcuts Ctrl+Z / Ctrl+Y
+- Lesson: velocity and accents in house hats (Channel Rack)
+- Lesson: tension and release with the V chord in the Piano Roll
+- Piano roll: transpose by octave buttons
+- Lesson: major vs minor feel of the same melody
+- Piano roll: octave up/down buttons
+- Lesson: octave shift for bass vs lead
+- Piano roll: select a bar then transpose only it
+- Lesson: sidechain pump feel for house
+- Circle of fifths wheel
+- Lesson: sharps vs flats on the piano roll
+- Piano roll: show note name only on C rows toggle
+- Lesson: using the circle of fifths to pick neighbor keys
+- Circle of fifths: show key signature sharps/flats count
+- Circle of fifths: play neighbor-key modulation demo
+- Lesson: key signatures and the circle
+- Lesson: modulate up a fifth in the Piano Roll (Transpose +7)
+- Circle of fifths: minor keys ring toggle
+- Lesson: modulation demo with Chords in a key strip
+- Piano roll: only-C-rows note label option
+- Lesson: copy a bar to build a 16-step melody
+- Piano roll: Clear bar 2 button
+- Lesson: build a 16-step melody with Copy then edit bar 2
+- Piano roll: Clear bar 1 button
+- Piano roll: Duplicate bar 2→1 button
+- Lesson: build a 16-step melody then clear and rewrite a bar
+- Make Copy bar buttons affect only current track
+- Lesson: mirror a phrase with Copy bar 2→1
+- Lesson: call and response using Copy bar then edit one note
+- Piano roll: Duplicate bar button respects current track
+- Lesson: answer phrase ends on the root
+- Piano roll: Swap bars 1↔2 button
+- Lesson: swap bars to flip call and response
+- Piano roll: Reverse bar button
+- Lesson: reverse a phrase (retrograde)
+- Piano roll: Reverse bar 2 button
+- Piano roll: Reverse both bars button
+- Lesson: reverse a phrase (retrograde) using Reverse bar 1/2
+- Lesson: retrograde on both bars
+- Piano roll: Reverse both bars button
+- Lesson: retrograde on the whole 16-step melody
+- Piano roll: Invert melody (flip pitches upside down) button
+- Lesson: invert a melody (mirror pitches)
+- Piano roll: Invert only bar 1/bar 2
+- Fix Reverse lesson Set up: E5 is above roll range (C5)
+- Piano roll: Invert around the melody's own center, keeping it in key
+- Lesson: the V chord tension in the Piano Roll with Hint
+- Piano roll: Invert only bar 1/bar 2 buttons
+- Piano roll: Invert bar 2 button
+- Lesson: invert just the call phrase (Invert bar 1)
+- Lesson: invert just the answer phrase (Invert bar 2)
+- Piano roll: Retrograde-inversion button
+- Lesson: retrograde-inversion (Retro-invert)
+- Lesson: shuffle in scale (every result sounds in key)
+- Piano roll: Shuffle only bar 1/bar 2
+- Piano roll: Shuffle bar 2 button
+- Lesson: shuffle just the call phrase (Shuffle bar 1)
+- Lesson: shuffle just the answer phrase (Shuffle bar 2)
+- Piano roll: Shuffle-in-chord-tones button
+- Lesson: shuffle chord tones (every note is a chord tone)
+- Piano roll: Shuffle chord tones per bar
+- Lesson: shuffle in scale vs chord tones comparison
+- Piano roll: Shuffle chord tones bar 1/bar 2 buttons
+- Piano roll: Chords bar 2 button
+- Lesson: chord tones in the call phrase only (Chords bar 1)
+- Lesson: chord tones in the answer phrase only (Chords bar 2)
+- Piano roll: Shuffle in scale bar buttons share one dropdown
+- Mixer preset buttons (Clean / Lo-fi / Club)
+- Lesson: sharps vs flats (enharmonics)
+- Lesson: mixer presets (hear Clean vs Lo-fi)
+- Mixer: darker Lo-fi low-pass (~2 kHz)
+- Lesson: EQ basics with the master low-pass
+- Mixer: preset name shown next to sliders
+- Lesson: sidechain pump feel (Club preset)
+- Mixer: reset-to-default button
+- Lesson: mixer reset (undo a messy mix)
+- Piano roll: Reset view/zoom button
+- Lesson: enharmonic ear game (is it the same pitch?)
+- Lesson: key names on the circle (F# vs Gb)
+- Ear game: name the sharp/flat spelling
+- Lesson: why F# vs Gb depends on the key
+- Lesson: ii chord (Bm7b5) leading to V7
+- Lesson: tritone in E7 (G# and D)
+- Lesson: i-iv-V-i full cadence
+- Lesson: VI chord (F) as a bright lift
+- Lesson: VI chord (F) then full cadence with VI
+- Lesson: borrowing the major IV in a minor key
+- Lesson: i-VI-III-VII full loop with the progression player
+- Lesson: the III chord (C) as relative major
+- Lesson: i-VI-III-VII loop plus bassline on roots
+- Progression player: add a lo-fi i-VI-III-VII preset
+- Progression player: remove duplicate House Am-F-C-G preset or rename it
+- Lesson: the III chord (C) as relative major
+- Lesson: bass rhythm variations (offbeat roots) over the loop
+- Lesson: add a melody over the i-VI-III-VII loop
